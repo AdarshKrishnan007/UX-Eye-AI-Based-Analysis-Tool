@@ -41,9 +41,8 @@ Make website usability and accessibility understandable for everyone. UX Eye AI 
 ---
 
 ## 💻 Tech Stack
-- **Frontend:** React.js + Custom CSS
-- **API:** reimagineweb.dev
-- **Optional Backend:** Node.js/Express (for saving reports, if required)
+- **Frontend:** React.js + Typescript
+
 
 ---
 
