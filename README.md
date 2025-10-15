@@ -20,7 +20,7 @@ Make website usability and accessibility understandable for everyone. UX Eye AI 
    - Example outputs:
      - “Your paragraph text color (#999) is too light on a white background, making it hard to read.”
      - “The heading font size is too small compared to the subheading, which may confuse users.”
-     - “This page lacks alt text for 3 images — screen reader users may not understand your visuals.”
+     - “This page lacks alt text for 3 images screen reader users may not understand your visuals.”
 
 3. **Visual Overlay Feedback**
    - Highlights problematic areas directly on the webpage or within a report panel.
