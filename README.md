@@ -35,7 +35,7 @@ Make website usability and accessibility understandable for everyone. UX Eye AI 
 
 ## 📷 Screenshot of ReimagineWeb Analysis
 
-![ReimagineWeb Analysis Screenshot](./Screeshot_of_Analysis_by_reimagineweb/AnalysisBy_reimagineweb.dev)  
+![ReimagineWeb Analysis Screenshot](./Screeshot_of_Analysis_by_reimagineweb/AnalysisBy_reimagineweb.dev.jpeg)  
 *Screenshot showing suggested actions and analysis summary provided by reimagineweb.dev.*
 
 ---
