@@ -1,30 +1,66 @@
-# React + TypeScript + Vite
+# UX Eye AI Based Analysis Tool
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**UX Eye AI** is an intelligent accessibility and UX feedback assistant that helps designers and developers understand website usability issues in **plain, human-readable language**. It integrates with the [reimagineweb.dev](https://reimagineweb.dev) API to analyze websites for accessibility, readability, color contrast, and layout issues, then presents actionable insights visually and via a report.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Goal
+Make website usability and accessibility understandable for everyone. UX Eye AI highlights critical issues, explains them in simple language, and provides recommendations, helping teams improve UX quickly.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## 🧩 Core Features
 
-- Configure the top-level `parserOptions` property like this:
+1. **Website Analysis Integration**
+   - Fetches website analysis data from the reimagineweb.dev API.
+   - Detects issues like low contrast text, poor readability fonts, unlabeled images, missing alt tags, and layout spacing problems.
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
-```
+2. **AI Explanation Engine**
+   - Converts technical issues into **plain English** explanations.
+   - Example outputs:
+     - “Your paragraph text color (#999) is too light on a white background, making it hard to read.”
+     - “The heading font size is too small compared to the subheading, which may confuse users.”
+     - “This page lacks alt text for 3 images — screen reader users may not understand your visuals.”
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+3. **Visual Overlay Feedback**
+   - Highlights problematic areas directly on the webpage or within a report panel.
+   - Red outlines for low-contrast elements, spacing issues, or unlabeled images.
+
+4. **Report Summary Panel**
+   - Categorizes issues: Contrast, Text, Images, Layout.
+   - Provides **AI-written recommendations** for each category.
+   - Exportable as **JSON** for sharing or team collaboration.
+
+---
+
+## 📷 Screenshot of ReimagineWeb Analysis
+
+![ReimagineWeb Analysis Screenshot](./Screeshot_of_Analysis_by_reimagineweb/AnalysisBy_reimagineweb.dev)  
+*Screenshot showing suggested actions and analysis summary provided by reimagineweb.dev.*
+
+---
+
+## 💻 Tech Stack
+- **Frontend:** React.js + Custom CSS
+- **API:** reimagineweb.dev
+- **Optional Backend:** Node.js/Express (for saving reports, if required)
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+      ```bash
+     git clone https://github.com/yourusername/ux-eye-ai.git
+     cd ux-eye-ai 
+
+2. Install dependencies:
+     ```bash
+     npm install
+
+3. Start the development server:
+     ```bash
+     npm start
+4. Open http://localhost:3000 in your browser.
+
+5. Enter a website URL to analyze and see UX & accessibility insights instantly.
